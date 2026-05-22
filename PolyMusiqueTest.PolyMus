@@ -1,0 +1,44 @@
+{
+  "nom": "Symphonie PolyMus",
+  "description": "Exemple de démonstration avec un son synthétique personnalisé.",
+  "hasFallingNotes": true,
+  
+  "leftPanel": {
+    "volume": 80,
+    "octave": -1,
+    "reverb": 45,
+    "reverbTime": 1500
+  },
+  
+  "instrument": {
+    "isDefault": false,
+    "waveform": 7,
+    "iD": "inst_custom_demo",
+    "nom": "Lead Synthétique",
+    "attackTimeMs": 25.0,
+    "releaseTimeMs": 250.0,
+    "sustainTimeMs": 500.0,
+    "sustainInfinite": false,
+    "enableDetuning": true,
+    "harmonics": [1.0, 0.75, 0.5, 0.25, 0.1, 0.0, 0.0, 0.0]
+  },
+  
+  "mapping": [
+    [ 
+      {"nom": "Do 4", "frequence": 261.63}, 
+      {"nom": "Mi 4", "frequence": 329.63}, 
+      {"nom": "Sol 4", "frequence": 392.00} 
+    ],
+    [ {"nom": "Ré 4", "frequence": 293.66} ],
+    [ {"nom": "Mi 4", "frequence": 329.63} ],
+    [ {"nom": "Fa 4", "frequence": 349.23} ],
+    [ {"nom": "Sol 4", "frequence": 392.00} ],
+    [ {"nom": "La 4", "frequence": 440.00} ]
+  ],
+  
+  "partition": [
+    { "touche": 0, "tempsDepartMs": 500, "dureeMs": 1000 },
+    { "touche": 1, "tempsDepartMs": 1500, "dureeMs": 500 },
+    { "touche": 4, "tempsDepartMs": 2000, "dureeMs": 1000 }
+  ]
+}

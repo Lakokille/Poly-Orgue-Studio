@@ -1,0 +1,90 @@
+{
+    "description": "Test de lecture automatique avec l'instrument Orgue (Waveform 3)",
+    "hasFallingNotes": true,
+    "instrument": {
+        "attackTimeMs": 15,
+        "enableDetuning": true,
+        "iD": "inst_orgue_defaut",
+        "nom": "Grand Orgue",
+        "releaseTimeMs": 150,
+        "sustainInfinite": true,
+        "waveform": 3
+    },
+    "leftPanel": {
+        "octave": 0,
+        "reverb": 35,
+        "reverbTime": 1500,
+        "volume": 70
+    },
+    "mapping": [
+        [
+            {
+                "frequence": 261.63,
+                "nom": "Do 4"
+            }
+        ],
+        [
+            {
+                "frequence": 293.66,
+                "nom": "Ré 4"
+            }
+        ],
+        [
+            {
+                "frequence": 329.63,
+                "nom": "Mi 4"
+            }
+        ],
+        [
+            {
+                "frequence": 349.23,
+                "nom": "Fa 4"
+            }
+        ],
+        [
+            {
+                "frequence": 392,
+                "nom": "Sol 4"
+            }
+        ],
+        [
+            {
+                "frequence": 440,
+                "nom": "La 4"
+            }
+        ]
+    ],
+    "nom": "Gamme Orgue Classique",
+    "partition": [
+        {
+            "dureeMs": 400,
+            "tempsDepartMs": 1000,
+            "touche": 0
+        },
+        {
+            "dureeMs": 400,
+            "tempsDepartMs": 1500,
+            "touche": 1
+        },
+        {
+            "dureeMs": 400,
+            "tempsDepartMs": 2000,
+            "touche": 2
+        },
+        {
+            "dureeMs": 400,
+            "tempsDepartMs": 2500,
+            "touche": 3
+        },
+        {
+            "dureeMs": 400,
+            "tempsDepartMs": 3000,
+            "touche": 4
+        },
+        {
+            "dureeMs": 1500,
+            "tempsDepartMs": 3500,
+            "touche": 5
+        }
+    ]
+}

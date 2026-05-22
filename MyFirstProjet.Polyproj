@@ -1,0 +1,347 @@
+{
+    "customInstruments": [
+    ],
+    "instrument": {
+        "attackTimeMs": 15,
+        "enableDetuning": false,
+        "formatBits": 32,
+        "harmonicVolumes": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "iD": "preset_0",
+        "isDefault": true,
+        "nom": "Sinusoïde (Pur)",
+        "releaseTimeMs": 150,
+        "sustainInfinite": true,
+        "sustainTimeMs": 0,
+        "waveform": 0
+    },
+    "leftPanel": {
+        "octave": 1,
+        "reverb": 71,
+        "reverbTime": 1652,
+        "volume": 71
+    },
+    "mapping": [
+        [
+            {
+                "frequence": 261.6300048828125,
+                "nom": "Do 4"
+            }
+        ],
+        [
+            {
+                "frequence": 293.6600036621094,
+                "nom": "Ré 4"
+            }
+        ],
+        [
+            {
+                "frequence": 329.6300048828125,
+                "nom": "Mi 4"
+            }
+        ],
+        [
+            {
+                "frequence": 349.2300109863281,
+                "nom": "Fa 4"
+            }
+        ],
+        [
+            {
+                "frequence": 392,
+                "nom": "Sol 4"
+            }
+        ],
+        [
+            {
+                "frequence": 440,
+                "nom": "La 4"
+            }
+        ]
+    ],
+    "musiques": [
+        {
+            "description": "Exemple de démonstration avec un son synthétique personnalisé.",
+            "hasFallingNotes": true,
+            "instrumentSettings": {
+                "attackTimeMs": 25,
+                "enableDetuning": true,
+                "harmonics": [
+                    1,
+                    0.75,
+                    0.5,
+                    0.25,
+                    0.1,
+                    0,
+                    0,
+                    0
+                ],
+                "iD": "inst_custom_demo",
+                "isDefault": false,
+                "nom": "Lead Synthétique",
+                "releaseTimeMs": 250,
+                "sustainInfinite": false,
+                "sustainTimeMs": 500,
+                "waveform": 7
+            },
+            "leftPanelSettings": {
+                "octave": -1,
+                "reverb": 45,
+                "reverbTime": 1500,
+                "volume": 80
+            },
+            "mappingSettings": [
+                [
+                    {
+                        "frequence": 261.63,
+                        "nom": "Do 4"
+                    },
+                    {
+                        "frequence": 329.63,
+                        "nom": "Mi 4"
+                    },
+                    {
+                        "frequence": 392,
+                        "nom": "Sol 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 293.66,
+                        "nom": "Ré 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 329.63,
+                        "nom": "Mi 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 349.23,
+                        "nom": "Fa 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 392,
+                        "nom": "Sol 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 440,
+                        "nom": "La 4"
+                    }
+                ]
+            ],
+            "nom": "Symphonie PolyMus",
+            "partitionData": [
+                {
+                    "dureeMs": 1000,
+                    "tempsDepartMs": 500,
+                    "touche": 0
+                },
+                {
+                    "dureeMs": 500,
+                    "tempsDepartMs": 1500,
+                    "touche": 1
+                },
+                {
+                    "dureeMs": 1000,
+                    "tempsDepartMs": 2000,
+                    "touche": 4
+                }
+            ]
+        },
+        {
+            "description": "Test de lecture automatique avec l'instrument Orgue (Waveform 3)",
+            "hasFallingNotes": true,
+            "instrumentSettings": {
+                "attackTimeMs": 15,
+                "enableDetuning": true,
+                "iD": "inst_orgue_defaut",
+                "nom": "Grand Orgue",
+                "releaseTimeMs": 150,
+                "sustainInfinite": true,
+                "waveform": 3
+            },
+            "leftPanelSettings": {
+                "octave": 0,
+                "reverb": 35,
+                "reverbTime": 1500,
+                "volume": 70
+            },
+            "mappingSettings": [
+                [
+                    {
+                        "frequence": 261.63,
+                        "nom": "Do 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 293.66,
+                        "nom": "Ré 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 329.63,
+                        "nom": "Mi 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 349.23,
+                        "nom": "Fa 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 392,
+                        "nom": "Sol 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 440,
+                        "nom": "La 4"
+                    }
+                ]
+            ],
+            "nom": "Gamme Orgue Classique",
+            "partitionData": [
+                {
+                    "dureeMs": 400,
+                    "tempsDepartMs": 1000,
+                    "touche": 0
+                },
+                {
+                    "dureeMs": 400,
+                    "tempsDepartMs": 1500,
+                    "touche": 1
+                },
+                {
+                    "dureeMs": 400,
+                    "tempsDepartMs": 2000,
+                    "touche": 2
+                },
+                {
+                    "dureeMs": 400,
+                    "tempsDepartMs": 2500,
+                    "touche": 3
+                },
+                {
+                    "dureeMs": 400,
+                    "tempsDepartMs": 3000,
+                    "touche": 4
+                },
+                {
+                    "dureeMs": 1500,
+                    "tempsDepartMs": 3500,
+                    "touche": 5
+                }
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "id": 0,
+            "mapping": [
+                [
+                    {
+                        "frequence": 261.6300048828125,
+                        "nom": "Do 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 293.6600036621094,
+                        "nom": "Ré 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 329.6300048828125,
+                        "nom": "Mi 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 349.2300109863281,
+                        "nom": "Fa 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 392,
+                        "nom": "Sol 4"
+                    }
+                ],
+                [
+                    {
+                        "frequence": 440,
+                        "nom": "La 4"
+                    }
+                ]
+            ],
+            "name": "Preset 1"
+        },
+        {
+            "id": 1,
+            "mapping": [
+                [
+                    {
+                        "frequence": 110,
+                        "nom": "La 2"
+                    },
+                    {
+                        "frequence": 195.99771118164062,
+                        "nom": "Sol 3"
+                    },
+                    {
+                        "frequence": 123.4708251953125,
+                        "nom": "Si 2"
+                    }
+                ],
+                [
+                ],
+                [
+                ],
+                [
+                    {
+                        "frequence": 97.99885559082031,
+                        "nom": "Sol 2"
+                    },
+                    {
+                        "frequence": 97.99885559082031,
+                        "nom": "Sol 2"
+                    },
+                    {
+                        "frequence": 261.6255798339844,
+                        "nom": "Do 4"
+                    },
+                    {
+                        "frequence": 261.6255798339844,
+                        "nom": "Do 4"
+                    }
+                ],
+                [
+                ],
+                [
+                ]
+            ],
+            "name": "Preset 2"
+        }
+    ]
+}

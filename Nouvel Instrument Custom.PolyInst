@@ -1,0 +1,22 @@
+{
+    "attackTimeMs": 10,
+    "enableDetuning": false,
+    "formatBits": 32,
+    "harmonicVolumes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+    ],
+    "iD": "",
+    "isDefault": false,
+    "nom": "Nouvel Instrument Custom",
+    "releaseTimeMs": 200,
+    "sustainInfinite": true,
+    "sustainTimeMs": 0,
+    "waveform": 7
+}

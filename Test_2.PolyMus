@@ -1,0 +1,49 @@
+{
+    "description": "Description...",
+    "hasFallingNotes": true,
+    "instrument": {
+        "attackTimeMs": 15,
+        "enableDetuning": true,
+        "harmonics": [
+            0.5376344323158264,
+            0.3225806653499603,
+            0.10752688348293304,
+            0.02688172087073326,
+            0.005376344081014395,
+            0,
+            0,
+            0
+        ],
+        "iD": "preset_6",
+        "nom": "Piano Acoustisque",
+        "releaseTimeMs": 500,
+        "sustainInfinite": false,
+        "sustainTimeMs": 2500,
+        "waveform": 6
+    },
+    "leftPanel": {
+        "reverb": 30,
+        "reverbTime": 1200,
+        "volume": 75
+    },
+    "mapping": [
+    ],
+    "nom": "Nouvelle Musique",
+    "partition": [
+        {
+            "dureeMs": 310,
+            "tempsDepartMs": 721,
+            "touche": 0
+        },
+        {
+            "dureeMs": 394,
+            "tempsDepartMs": 1345,
+            "touche": 1
+        },
+        {
+            "dureeMs": 348,
+            "tempsDepartMs": 2035,
+            "touche": 2
+        }
+    ]
+}

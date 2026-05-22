@@ -1,0 +1,18 @@
+# Ignorer les dossiers de compilation Qt
+build-*/
+debug/
+release/
+
+# Ignorer les fichiers de configuration locaux
+*.user
+*.user.*
+Makefile*
+
+# Ignorer les exécutables et bibliothèques
+*.exe
+*.dll
+*.o
+*.obj
+
+# Ignorer les archives (ton fichier final à distribuer)
+*.zip
